@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("BG.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.50); /* white with 85% opacity */
+    padding: 20px;
+    border-radius: 8px;
+}
